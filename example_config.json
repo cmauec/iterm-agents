@@ -1,0 +1,44 @@
+{
+  "profile": "Default",
+  "tabs": [
+    {
+      "profile": "Default",
+      "layout": {
+        "split": "vertical",
+        "children": [
+          {
+            "split": "horizontal",
+            "children": ["panel1", "panel2"]
+          },
+          {
+            "split": "horizontal",
+            "children": ["panel3", "panel4"]
+          }
+        ]
+      },
+      "panels": {
+        "panel1": { "dir": "~/Projects", "command": "git status" },
+        "panel2": { "dir": "~/Projects", "command": "npm run dev" },
+        "panel3": { "dir": "~/Projects/logs", "command": "tail -f app.log" },
+        "panel4": { "dir": "~/Projects" }
+      }
+    },
+    {
+      "layout": {
+        "split": "vertical",
+        "children": [
+          "panel1",
+          {
+            "split": "horizontal",
+            "children": ["panel2", "panel3"]
+          }
+        ]
+      },
+      "panels": {
+        "panel1": { "dir": "~/Projects" },
+        "panel2": { "dir": "~/Projects" },
+        "panel3": { "dir": "~/Projects" }
+      }
+    }
+  ]
+}
