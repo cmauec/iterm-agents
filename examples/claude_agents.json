@@ -1,0 +1,26 @@
+{
+  "profile": "Default",
+  "tabs": [
+    {
+      "layout": {
+        "split": "vertical",
+        "children": [
+          {
+            "split": "horizontal",
+            "children": ["panel1", "panel2"]
+          },
+          {
+            "split": "horizontal",
+            "children": ["panel3", "panel4"]
+          }
+        ]
+      },
+      "panels": {
+        "panel1": { "dir": "~/Projects/my-app", "command": "claude --model sonnet" },
+        "panel2": { "dir": "~/Projects/my-app", "command": "claude --model opusplan" },
+        "panel3": { "dir": "~/Projects/my-app", "command": "lazygit" },
+        "panel4": { "dir": "~/Projects/my-app", "command": "claude --model haiku" }
+      }
+    }
+  ]
+}

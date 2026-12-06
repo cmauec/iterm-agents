@@ -1,0 +1,43 @@
+{
+  "profile": "Default",
+  "tabs": [
+    {
+      "layout": {
+        "split": "vertical",
+        "children": [
+          {
+            "split": "horizontal",
+            "children": ["panel1", "panel2"]
+          },
+          {
+            "split": "horizontal",
+            "children": ["panel3", "panel4"]
+          }
+        ]
+      },
+      "panels": {
+        "panel1": { "dir": "~/Projects/my-app" },
+        "panel2": { "dir": "~/Projects/my-app" },
+        "panel3": { "dir": "~/Projects/my-app" },
+        "panel4": { "dir": "~/Projects/my-app" }
+      }
+    },
+    {
+      "layout": {
+        "split": "vertical",
+        "children": [
+          "panel1",
+          {
+            "split": "horizontal",
+            "children": ["panel2", "panel3"]
+          }
+        ]
+      },
+      "panels": {
+        "panel1": { "dir": "~/Projects/my-app" },
+        "panel2": { "dir": "~/Projects/my-app" },
+        "panel3": { "dir": "~/Projects/my-app" }
+      }
+    }
+  ]
+}
